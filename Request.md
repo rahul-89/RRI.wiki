@@ -19,7 +19,10 @@
 				
 			</xsl:when>
 			<xsl:when test="@HCAS.ENFORCE.ENTERPRISE.FLOW != true" && test="@request == null">
-				
+				<HTTPRequestChange >
+					<errorCode>400</errorCode>
+					<errorMessge>902.40</errorMessge>
+				<HTTPRequestChange >
 			</xsl:when>
 		</xsl:choose>
 	</xsl:template>
