@@ -12,10 +12,10 @@
 	
 	<xsl:template match="//HTTPResponse/Headers/Header">
 		<xsl:choose>
-			<xsl:when test="@contentType != 'application/json'">
+			<xsl:when test="@contentType != 'application/json' OR @contentType != 'application/x-www-form-urlencoded'">
 				<HTTPResponseChange>
 					<error>400</error>
-					<error_description>Unsupportedd redirect_uri </error_description>
+					<error_description>902</error_description>
 				</HTTPResponseChange>
 			</xsl:when>
 		</xsl:choose>
